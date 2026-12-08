@@ -105,4 +105,3 @@ Locations are city-level coordinates of real facilities named in the thesis. ACC
 ## License
 
 MIT
-# route_optimization_thesis
